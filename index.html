@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Restrito</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="login-container" id="loginTela">
+
+        <div class="logo">🔐</div>
+
+        <h1>ACESSO RESTRITO</h1>
+
+        <p>Entre com suas credenciais para continuar.</p>
+
+        <form id="loginForm">
+
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Usuário"
+                required
+            >
+
+            <input
+                type="password"
+                id="senha"
+                placeholder="Senha"
+                required
+            >
+
+            <button type="submit">
+                ENTRAR
+            </button>
+
+        </form>
+
+        <div id="erro"></div>
+
+        <small>
+            Sistema protegido • Acesso monitorado
+        </small>
+
+    </div>
+
+
+    <div class="painel escondido" id="painelTela">
+
+        <div class="alerta">⚠️</div>
+
+        <h1>ACESSO AUTORIZADO</h1>
+
+        <p class="loading">
+            Preparando seu acesso...
+        </p>
+
+        <div class="barra">
+            <div id="progresso"></div>
+        </div>
+
+        <div id="porcentagem">0%</div>
+
+        <div class="terminal" id="terminal">
+            > Sistema iniciado...
+        </div>
+
+        <button
+            class="botao-final"
+            id="botaoFinal"
+            onclick="mostrarResultado()"
+        >
+            CONTINUAR
+        </button>
+
+    </div>
+
+    <div class="final escondido" id="finalTela">
+
+        <div class="emoji">💀</div>
+
+        <h1>PARABÉNS!</h1>
+
+        <p>Você conseguiu entrar no sistema.</p>
+
+        <div class="troll">
+            Só que não tinha absolutamente nada aqui.
+        </div>
+
+        <button onclick="location.reload()">
+            VOLTAR
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
